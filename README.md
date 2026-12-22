@@ -4,7 +4,7 @@ Intelligent multi-agent travel planning and recommendation workspace that transf
 
 ## Live Application
 
-- **Working Frontend URL:** [https://ais-pre-ygp74bxw4wxxv3ib5d52ac-1044603819693.asia-southeast1.run.app](https://ais-pre-ygp74bxw4wxxv3ib5d52ac-1044603819693.asia-southeast1.run.app)
+- **Working Frontend URL:** https://tripmate-ai-6716.ai.studio/
 
 ## Features
 
